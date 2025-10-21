@@ -1,0 +1,1 @@
+Firearms exist in the game. But the documentation for creating firearms is missing for now.

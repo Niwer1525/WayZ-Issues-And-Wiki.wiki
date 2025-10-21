@@ -1,0 +1,1 @@
+# Vehicles are still in development and not yet available in the game.
