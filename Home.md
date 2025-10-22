@@ -17,6 +17,10 @@ This system is designed to be **simple**, **modular**, and **flexible**, so you 
 
 - **[WayZ extension for Blockbench](https://github.com/Niwer1525/WayZ-Issues-And-Wiki/releases/download/Initial_Pack_Release/animatedOBJ.js)** — Adds WayZ-specific features to Blockbench, such as exporting models, animation and collisions.
   *Download the extension and install it via Blockbench’s `File` > `Plugins...` > `Load Plugin from File` menu.*
+  You can also install the plugin via Blockbench’s `File` > `Plugins...` > `Load Plugin from URL` menu.* with the direct link :
+  ```
+  https://github.com/Niwer1525/WayZ-Issues-And-Wiki/releases/download/Initial_Pack_Release/animatedOBJ.js
+  ```
   The file is a JavaScript file (`.js`).
 
 - **[Blender](https://www.blender.org/)** — Ideal if you prefer a traditional 3D modeling workflow.  
