@@ -108,15 +108,15 @@ Each cube must be named following this pattern: `collision_id`
 
 **Visual Guide:**
 
-![Step 1](https://cdn.discordapp.com/attachments/1429889344696750194/1431331330762735686/image.png)
+![Step 1](https://cdn.discordapp.com/attachments/1429889344696750194/1431331330762735686/image.png?ex=68fd06ae&is=68fbb52e&hm=e814858b8d8332eb5dd2fdf7c3fe366f32d0a3d366ff2752ad1427b52dc6cd99&)
 
-![Step 2](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331245215824/image.png)
+![Step 2](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331245215824/image.png?ex=68fd06ae&is=68fbb52e&hm=06b90c41d899fa7262b621c51d1affc099d076fa1bba918a29ac7cdab5f9e530&)
 
-![Step 3](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331584950452/image.png)
+![Step 3](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331584950452/image.png?ex=68fd06ae&is=68fbb52e&hm=0b1f3609f70145abe9fbe8e006eaacab1d8eeab191fbf7ec796f89f81d8e35b2&)
 
-![Step 4](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331920363692/image.png)
+![Step 4](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331920363692/image.png?ex=68fd06ae&is=68fbb52e&hm=11fda24e7f7cdfb567e2403073cc947e7db2b59cbb81ec308999800e169d4c62&)
 
-![Step 5](https://cdn.discordapp.com/attachments/1429889344696750194/1431331332276883589/image.png)
+![Step 5](https://cdn.discordapp.com/attachments/1429889344696750194/1431331332276883589/image.png?ex=68fd06ae&is=68fbb52e&hm=2963c79d2d03333a08e5de5522ea8bc7bf06e988d2c3eb587ccd39fe3001290e&)
 
 
 * **animationsPaths** : Map<String, String> — Defines the paths to the animation files for the model.
