@@ -1,4 +1,4 @@
-# 3D Models and Animations
+markdown# 3D Models and Animations
 
 In WayZ, 3D models and animations are essential components for creating immersive content packs. They allow you to bring your creations to life, whether it's a new vehicle, weapon, or character.
 
@@ -7,7 +7,7 @@ In WayZ, 3D models and animations are essential components for creating immersiv
 ## 📂 Folder Structure
 
 3D models and animations can be placed anywhere within YOUR `content-pack/your_pack_name` directory since every animation and model file can be specified within JSON of each object (Using the `model` and `animations` properties).
-However, for better organization, it's recommended to follow a structured approach. Here’s a suggested folder structure:
+However, for better organization, it's recommended to follow a structured approach. Here's a suggested folder structure:
 .minecraft/ <br>
 ├── content-pack/ <br>
 &ensp;└── assets/ <br>
@@ -28,7 +28,6 @@ You can create as many subfolders as you need to keep your files organized.
 Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, etc.) share common model parameters.
 
 ### 🧾 Example JSON
-
 ```json
 {
   "modelPath": "wayz:models/props/vehicles/trucks/your_model.obj",
@@ -71,6 +70,54 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
 
 * **collisions** : `List<CollisionParameter>` — List of custom collision boxes for the object. Each collision box is defined by its position and size, allowing for precise control over how the object interacts with the game world.
   They can be generated from BlockBench via our plugin. Also they can be combine with the auto-generated collisions (But generally you don't want to, cause if your creating custom collisions it's not to override them).
+
+#### Creating Perfect Collisions for Complex Models
+
+For complex models requiring precise collision boxes, follow these steps:
+
+**1. Install the Plugin**  
+Download and install our custom BlockBench plugin designed for this mod.
+
+**2. Set Up BlockBench**
+- Open BlockBench
+- Import the plugin
+- Create a new **Generic Model** (for collision creation)
+
+**3. Build Collision Boxes**
+- Add **CUBES** (not meshes) to represent collision areas
+- Fill your model with cubes to match the desired collision shape
+
+**4. Name Your Collision Cubes**  
+Each cube must be named following this pattern: `collision_id`
+
+**Example**: If you created 4 cubes, name them:
+- `collision_1`
+- `collision_2`
+- `collision_3`
+- `collision_4`
+
+**5. Export the Data**
+- Go to **File** → **Export** → **Kinetic Data Export**
+- Check the box **"Export Model"**
+- Copy the generated collision data
+- Click **Confirm**
+
+**6. Integrate into Your Content Pack**
+- Add the new `.obj` file to your content pack
+- Paste the collision code you copied into your JSON file
+
+**Visual Guide:**
+
+![Step 1](https://cdn.discordapp.com/attachments/1429889344696750194/1431331330762735686/image.png)
+
+![Step 2](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331245215824/image.png)
+
+![Step 3](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331584950452/image.png)
+
+![Step 4](https://cdn.discordapp.com/attachments/1429889344696750194/1431331331920363692/image.png)
+
+![Step 5](https://cdn.discordapp.com/attachments/1429889344696750194/1431331332276883589/image.png)
+
 
 * **animationsPaths** : Map<String, String> — Defines the paths to the animation files for the model.
   The **key** is an internal name (used in-game), the keys are hardcoded depending on the object type:
