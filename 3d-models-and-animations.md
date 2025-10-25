@@ -1,4 +1,3 @@
-markdown# 3D Models and Animations
 
 In WayZ, 3D models and animations are essential components for creating immersive content packs. They allow you to bring your creations to life, whether it's a new vehicle, weapon, or character.
 
