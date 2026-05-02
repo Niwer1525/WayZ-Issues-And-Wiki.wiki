@@ -12,7 +12,7 @@ They can be crafted using various ingredients and may have unique properties bas
 &ensp;&ensp;└── `medicines`/ <br>
 &ensp;&ensp;&ensp;└── `your_medic_item.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── item/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── `your_medic_item.png` // Or the specified texturePath <br>
@@ -52,7 +52,7 @@ They can be crafted using various ingredients and may have unique properties bas
 ## ⚙️ Available Parameters
 
 * **texturePath** : `String` — The texture used by the item.
-  The value is the texture path in the format `modid:path` relative to the `assets/modid/textures/item` folder. If not set, the name of the item will be used (`wayz:your_medic_item` — `assets/wayz/textures/item/your_medic_item.png`).
+  The value is the texture path in the format `modid:path` relative to the `assets/modid/textures/item` folder. If not set, the name of the item will be used (`niwer_engine:your_medic_item` — `assets/niwer_engine/textures/item/your_medic_item.png`).
 
 * **maxStackSize** : `Integer` — Defines the maximum stack size for this item.
 
