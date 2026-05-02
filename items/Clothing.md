@@ -60,7 +60,7 @@
 ---
 
 ## 🖼️ Textures
-Basic items textures are always located in the `assets/wayz/textures/item/clothings/your_clothing_item.png` folder of your content pack.
+Basic items textures are always located in the `assets/niwer_engine/textures/item/clothings/your_clothing_item.png` folder of your content pack.
 
 ---
 
