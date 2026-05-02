@@ -15,7 +15,7 @@ This system is designed to be **simple**, **modular**, and **flexible**, so you 
 - **[Blockbench](https://www.blockbench.net/)** — Used for creating **animations**, **collisions**, **seats**, and **3D models**.  
   *(Even if you model in another software, you’ll still need Blockbench for animations and collision setup.)*
 
-- **[Kinetic extension for Blockbench](https://github.com/WayZ-Minecraft/Kinetic/releases/latest/download/kinetic_niwer_engine_blockbench_exporter.js)** — Adds WayZ-specific features to Blockbench, such as exporting models, animation and collisions.
+- **[Kinetic extension for Blockbench](https://github.com/WayZ-Minecraft/Kinetic/releases/latest/download/kinetic_niwer_engine_blockbench_exporter.js)** — Adds Niwer's Engine-specific features to Blockbench, such as exporting models, animation and collisions.
   *Download the extension and install it via Blockbench’s `File` > `Plugins...` > `Load Plugin from File` menu.*
   You can also install the plugin via Blockbench’s `File` > `Plugins...` > `Load Plugin from URL` menu.* with the direct link :
   ```
