@@ -1,6 +1,6 @@
-# Welcome to the WayZ Content Packs Wiki!
+# Welcome to the Niwer's Engine Content Packs Wiki!
 
-The **Content Packs System** is a feature of the *WayZ Mod* that allows you to easily create custom **items**, **entities**, **props**, **armors**, and more — all through a fully configurable, JSON-friendly workflow.
+The **Content Packs System** is a feature of the *Niwer's Engine* that allows you to easily create custom **items**, **entities**, **props**, **armors**, and more — all through a fully configurable, JSON-friendly workflow.
 
 This system is designed to be **simple**, **modular**, and **flexible**, so you can expand your game content without touching the mod’s source code.
 
