@@ -58,7 +58,7 @@
 * **allowNBT** : `Boolean` — If `true`, allows the item to have custom NBT data.
 
 ### ItemStack parameters
-* **name** : `String` — The name of the item (should match an existing item in the game as `modid:item_name`). E.G : "lemon", "wayz:monster", "minecraft:apple".
+* **name** : `String` — The name of the item (should match an existing item in the game as `modid:item_name`). E.G : "lemon", "niwer_engine:monster", "minecraft:apple".
 * **count** : `Integer` — The quantity of the item (must be greater than 0).
 * **and** : `ItemStack` — An additional ItemStack to combine with this one.
 
