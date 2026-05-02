@@ -60,7 +60,7 @@ Add a `banner.png` (or any supported image format) to visually represent your pa
 Inside your pack folder, create the following directory structure: <br>
 your_pack_name/ <br>
 └── assets/ <br>
-    └── wayz/ <br>
+    └── niwer_engine/ <br>
 The `assets` folder works exactly like a Minecraft resource pack —
 you can override **textures**, **models**, and **sounds** from **vanilla**, **other mods**, or even **other content packs**.
 
@@ -75,7 +75,7 @@ Also we support texture that arn't multiple of 16, but for best results we recom
 When creating your content pack, you’ll frequently use the `ItemStack`, `ContentPackSound`, or `Vector3` data types to define items and their quantities.
 
 ### ItemStack parameters
-* **name** : `String` — The name of the item (should match an existing item in the game as `modid:item_name`). E.G : "lemon", "wayz:monster", "minecraft:apple".
+* **name** : `String` — The name of the item (should match an existing item in the game as `modid:item_name`). E.G : "lemon", "niwer_engine:monster", "minecraft:apple".
 * **count** : `Integer` — The quantity of the item (must be greater than 0).
 * **and** : `ItemStack` — An additional ItemStack to combine with this one.
 
@@ -94,7 +94,7 @@ When creating your content pack, you’ll frequently use the `ItemStack`, `Conte
 * **referTo** : `List<String>` — List of sound names to refer to existing sounds defined elsewhere in the content pack. This is not used to create a sound but a list of multiple sound instance. (And each instance can have multiple sounds files if multiSound > 1)
 
 * **name** : `String` — The name of the sound.
-* **path** : `String` — The path to the sound file (without file extension), relative to the `assets/wayz/sounds/` folder.
+* **path** : `String` — The path to the sound file (without file extension), relative to the `assets/niwer_engine/sounds/` folder.
 * **category** : `String` — The sound category (e.g., "BLOCKS", "MUSIC", "RECORDS", "WEATHER", "HOSTILE", "NEUTRAL", "PLAYERS", "AMBIENT", "VOICE").
 * **multiSound** : `Integer` — The number of different sound variations available for this sound. Will search for files with suffixes `_1`, `_2`, etc.
 * **volume** : `Float` — The volume of the sound (default is `1.0`).
