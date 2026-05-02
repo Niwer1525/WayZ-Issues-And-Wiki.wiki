@@ -1,5 +1,5 @@
 
-In WayZ, 3D models and animations are essential components for creating immersive content packs. They allow you to bring your creations to life, whether it's a new vehicle, weapon, or character.
+In the engine, 3D models and animations are essential components for creating immersive content packs. They allow you to bring your creations to life, whether it's a new vehicle, weapon, or character.
 
 ---
 
@@ -10,7 +10,7 @@ However, for better organization, it's recommended to follow a structured approa
 .minecraft/ <br>
 ├── content-pack/ <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── models/ <br>
 &ensp;&ensp;&ensp;&ensp;└── `...` <br>
 
@@ -29,8 +29,8 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
 ### 🧾 Example JSON
 ```json
 {
-  "modelPath": "wayz:models/props/vehicles/trucks/your_model.obj",
-  // Path to the 3D model file (.obj format)
+  "modelPath": "models/props/vehicles/trucks/your_model",
+  // Path to the 3D model file
   
   "modelPartToHide": [
     "part_name_1",
@@ -40,7 +40,7 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
   
   "texturePath": {
     "truck_body": {
-      "path": "wayz:textures/props/vehicles/trucks/body_texture.png",
+      "path": "textures/props/vehicles/trucks/body_texture",
       // Path to the texture file (.png format)
       
       "meshesNames": ["body_mesh", "chassis_mesh"],
@@ -53,7 +53,7 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
       // Enable texture smoothing (bilinear filtering)
     },
     "truck_doors": {
-      "path": "wayz:textures/props/vehicles/trucks/doors_texture.png",
+      "path": "textures/props/vehicles/trucks/doors_texture",
       "meshesNames": [],
       "animationSpeed": -1,
       "smooth": true
@@ -184,13 +184,13 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
   ],
   
   "animationsPaths": {
-    "idle": "wayz:animations/props/vehicles/trucks/idle_animation.json",
+    "idle": "animations/props/vehicles/trucks/idle_animation",
     // Animation for idle state (e.g., generator motor moving)
     
-    "open": "wayz:animations/props/doors/door_open.json",
+    "open": "animations/props/doors/door_open",
     // Animation for opening (e.g., doors, hatches)
     
-    "close": "wayz:animations/props/doors/door_close.json"
+    "close": "animations/props/doors/door_close"
     // Animation for closing (e.g., doors, hatches)
   }
 }
@@ -200,7 +200,7 @@ Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, e
 
 * **modelPath** : `String` — Defines the path to the 3D model file (in `.obj` format).
   It's the model path in the format `modid:path`. You have to specify the entire path because models are not in a default folder.
-  Example: `wayz:models/props/vehicles/trucks/your_model.obj`
+  Example: `models/props/vehicles/trucks/your_model`
 
 * **modelPartToHide** : `List<String>` — A list of model part names to hide when rendering the model.
   This is useful for hiding specific parts of a model without needing to create a separate model file.
@@ -274,14 +274,14 @@ Each cube must be named following this pattern: `collision_id`
     - `close` : For objects that have a closing animation (Such as doors, hatches, etc.).
   <br>
   The **value** is the animation path in the format `modid:path`.
-  Example: `wayz:animations/props/vehicles/trucks/your_animation.json`
+  Example: `animations/props/vehicles/trucks/your_animation`
 
 
 ### 🖼️ Texture Parameters
 
 * **path**: `String` — Defines the path to the texture file (in `.png` format).
   It's the texture path in the format `modid:path`. You have to specify the entire path because textures are not in a default folder.
-  Example: `wayz:textures/props/vehicles/trucks/your_texture.png`
+  Example: `textures/props/vehicles/trucks/your_texture`
 
 * **meshesNames**: `List<String>` — A list of model mesh names to apply this texture to.
   If empty or not specified, the texture will be applied to all meshes in the model.
