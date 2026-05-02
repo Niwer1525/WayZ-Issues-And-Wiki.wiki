@@ -74,7 +74,7 @@
     "ignoreArmorsForDamages": false,
     "noDamages": false,
     "dontDamageIfWearing": { // The player will not take damages if he is wearing both items
-        "name": "wayz:gas_mask",
+        "name": "niwer_engine:gas_mask",
         "and": { "name": "hazmat_vest" }
     }
 }
