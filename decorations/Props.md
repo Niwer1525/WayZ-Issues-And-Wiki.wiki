@@ -1,5 +1,4 @@
-# 🛏️ Prop
-s
+# 🛏️ Props
 **Props** are 3D objects that can be placed in the game world without any grid restrictions.
 They are perfect for adding decorative elements, furniture, or any other non-block structures to enhance your environment.
 
@@ -13,7 +12,7 @@ You can freely define their texture and properties using a simple JSON configura
 &ensp;└── props/ <br>
 &ensp;&ensp;└── `your_prop_name.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── models/ <br>
 &ensp;&ensp;&ensp;&ensp;└── `<sub_folders_as_you_wish>` / <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── `model.obj` <br>
@@ -42,7 +41,7 @@ You can freely define their texture and properties using a simple JSON configura
     "sounds": [
         {
             "name": "your_sound_name",
-            "path": "props/your_sound_path", // According to the exemple it will be located in assets/wayz/sounds/props/your_sound_path.ogg
+            "path": "props/your_sound_path", // According to the exemple it will be located in assets/niwer_engine/sounds/props/your_sound_path.ogg
             "category": "BLOCKS"
         }
     ],
