@@ -13,7 +13,7 @@ However, in the official Content-Packs we're no longer using theses blocks, pref
 &ensp;&ensp;└── `plants`/ <br>
 &ensp;&ensp;&ensp;└── `your_plant_name.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── block/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── `your_texture.png` <br>
