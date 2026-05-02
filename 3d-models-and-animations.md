@@ -23,7 +23,7 @@ You can create as many subfolders as you need to keep your files organized.
 
 ---
 
-## 🖨️ Model Parameters
+## 🖨️ Pack Model Data
 Every object that uses a 3D model (props, grenades, melee, firearms, vehicles, etc.) share common model parameters.
 
 ### 🧾 Example JSON
