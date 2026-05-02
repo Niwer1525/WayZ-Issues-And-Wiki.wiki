@@ -14,7 +14,7 @@ You can freely define their texture and properties using a simple JSON configura
 &ensp;&ensp;└── `basic`/ <br>
 &ensp;&ensp;&ensp;└── `your_block_name.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── block/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── `your_texture.png` <br>
