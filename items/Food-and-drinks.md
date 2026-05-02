@@ -12,7 +12,7 @@ They can be consumed to restore hunger and thirst, and may have additional effec
 &ensp;&ensp;└── `foods`/ <br>
 &ensp;&ensp;&ensp;└── `your_food_item.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── item/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── foods/ <br>
@@ -86,7 +86,7 @@ They can be consumed to restore hunger and thirst, and may have additional effec
 ---
 
 ## 🖼️ Textures
-Food and drinks textures are always located in the `assets/wayz/textures/item/foods/your_food_item.png` folder of your content pack.
+Food and drinks textures are always located in the `assets/niwer_engine/textures/item/foods/your_food_item.png` folder of your content pack.
 
 ---
 
