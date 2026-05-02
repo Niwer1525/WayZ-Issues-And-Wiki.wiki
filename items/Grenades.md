@@ -12,7 +12,7 @@ There's a variety of grenade types, each with unique effects and behaviors.
 &ensp;&ensp;└── `grenades`/ <br>
 &ensp;&ensp;&ensp;└── `your_grenade_item.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── item/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── grenades/ <br>
@@ -90,7 +90,7 @@ There's a variety of grenade types, each with unique effects and behaviors.
 ---
 
 ## 🖼️ Textures
-Grenade items textures are always located in the `assets/wayz/textures/item/grenades/your_grenade_item.png` folder of your content pack.
+Grenade items textures are always located in the `assets/niwer_engine/textures/item/grenades/your_grenade_item.png` folder of your content pack.
 
 ---
 
