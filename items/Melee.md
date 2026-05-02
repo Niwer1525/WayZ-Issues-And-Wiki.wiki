@@ -11,7 +11,7 @@
 &ensp;&ensp;└── `melees`/ <br>
 &ensp;&ensp;&ensp;└── `your_melee_item.json` <br>
 &ensp;└── assets/ <br>
-&ensp;&ensp;└── wayz/ <br>
+&ensp;&ensp;└── niwer_engine/ <br>
 &ensp;&ensp;&ensp;└── textures/ <br>
 &ensp;&ensp;&ensp;&ensp;└── item/ <br>
 &ensp;&ensp;&ensp;&ensp;&ensp;└── `melees`/ <br>
@@ -59,7 +59,7 @@
 ---
 
 ## 🖼️ Textures
-Melee items textures are always located in the `assets/wayz/textures/item/melees/your_melee_item.png` folder of your content pack.
+Melee items textures are always located in the `assets/niwer_engine/textures/item/melees/your_melee_item.png` folder of your content pack.
 
 ---
 
