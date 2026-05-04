@@ -39,6 +39,20 @@ They don't have complex behaviors but are essential for various gameplay mechani
 
 * **maxStackSize** : `Integer` — Defines the maximum stack size for this item.
 
+* **storageType** : `EnumStorageType` — Defines the type of liquid stored (And can be electricity, for energy cells)
+  Can be:
+  * `NONE` — No storage.
+  * `WATER` — Stores water
+  * `FUEL` — Stores fuel
+  * `ELECTRIC` — Stores electricity (E.G : energy cell)
+* **containerCapacityUnit** : `EnumContainerCapacityUnit` — Defines which unit your item will work with.
+  Can be:
+  * `mL`
+  * `cL`
+  * `dL`
+  * `L
+* **storageCapacity** : `Integer` — The storage capacity of your item. (In your previously defined unit.)
+
 ---
 
 ## 🖼️ Textures
