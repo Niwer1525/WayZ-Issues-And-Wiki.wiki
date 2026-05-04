@@ -29,7 +29,10 @@ They don't have complex behaviors but are essential for various gameplay mechani
 	"displayNames": { // Language Localization
 		"en": "Your Basic Item",
 		"fr": "Votre Objet Basique"
-	}
+	},
+	"storageType": "FUEL",
+	"containerCapacityUnit": "L",
+	"storageCapacity": 20 // Will be able to store 20 liters of fuel
 }
 ```
 
