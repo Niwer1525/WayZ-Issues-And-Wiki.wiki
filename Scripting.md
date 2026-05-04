@@ -16,4 +16,11 @@ _Note : We're selling a few official scripts on our shop._
 &ensp;&ensp;&ensp;└── `a_script.js` <br>
 
 ---
+### Were to start
+You may have already used a code editor for the rest of your content-pack.
+If you didn't had one : **[Visual Studio Code (VSCode)](https://code.visualstudio.com/)** is the way to go since it's lightweight, powerful, and provides native JavaScript support.
+
+
+
+---
 ### WIP
