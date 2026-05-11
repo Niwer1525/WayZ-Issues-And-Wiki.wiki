@@ -20,7 +20,7 @@ They don't have complex behaviors but are essential for various gameplay mechani
 
 ---
 
-### 🧾 Example JSON
+### 🧾 Examples JSON
 
 ```json
 {
@@ -36,11 +36,31 @@ They don't have complex behaviors but are essential for various gameplay mechani
 }
 ```
 
+```json
+{
+	"maxStackSize": 1,
+	"displayNames": {
+		"en": "Talkie Walkie",
+		"fr": "Talkie Walkie"
+	},
+	"inventoryVolume": {
+		"x": 1,
+		"y": 2
+	},
+	"itemType": "TALKIE_WALKIE"
+}
+```
 ---
 
 ## ⚙️ Available Parameters
 
 * **maxStackSize** : `Integer` — Defines the maximum stack size for this item.
+
+* **itemType** : `EnumItemType` — Defines the behaviour of the item
+  Can be:
+  * `DEFAULT` — No custom/complex behaviour
+  * `TALKIE_WALKIE` — Will behave as a talkie walkie in which you can talk (with your voice !)
+  * `CONTROL_TABLET` — Will behave as a tablet for controlling drones
 
 * **storageType** : `EnumStorageType` — Defines the type of liquid stored (And can be electricity, for energy cells)
   Can be:
