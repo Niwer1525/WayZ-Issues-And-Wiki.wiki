@@ -20,6 +20,14 @@ _Note : We're selling a few official scripts on our shop._
 You may have already used a code editor for the rest of your content-pack.
 If you didn't had one : **[Visual Studio Code (VSCode)](https://code.visualstudio.com/)** is the way to go since it's lightweight, powerful, and provides native JavaScript support.
 
+### Dumping to TS
+We allow generating typescript definition files to make your life easier when coding.
+First of all you need to "dump" the game to `ts.d` files, you can do that via the wheel menu :
+<img width="1012" height="871" alt="image" src="https://github.com/user-attachments/assets/5829ffb1-1abb-4c0d-a75e-cfb534b34a40" />
+
+Then you will have to open the `content-packs` (NOT YOUR PACK FOLDER) folder into vscode.
+
+
 ---
 
 ### Logging
