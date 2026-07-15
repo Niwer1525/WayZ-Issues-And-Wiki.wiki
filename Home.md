@@ -32,6 +32,12 @@ This system is designed to be **simple**, **modular**, and **flexible**, so you 
 
 ---
 
+## Other docs
+
+- **[The book of Shaders](https://thebookofshaders.com/)** — For create custom (post-processing) shaders.
+
+---
+
 ## Next Steps
 _Learn [the prerequisites](./Getting-Started) !_
 
